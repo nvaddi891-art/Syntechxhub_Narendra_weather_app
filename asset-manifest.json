@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Syntechxhub_Narendra_weather_app/static/css/main.759b41d0.css",
+    "main.js": "/Syntechxhub_Narendra_weather_app/static/js/main.808bcf11.js",
+    "index.html": "/Syntechxhub_Narendra_weather_app/index.html",
+    "main.759b41d0.css.map": "/Syntechxhub_Narendra_weather_app/static/css/main.759b41d0.css.map",
+    "main.808bcf11.js.map": "/Syntechxhub_Narendra_weather_app/static/js/main.808bcf11.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.759b41d0.css",
+    "static/js/main.808bcf11.js"
+  ]
+}
